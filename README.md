@@ -30,6 +30,16 @@ flowchart LR
 
 ---
 
+## Turnkey Reference PCBA Package (`hardware/`)
+
+To bridge firmware integration with physical cabinet deployment, `hardware/` includes a complete reference manufacturing specification:
+
+- [`hardware/BOM_JLCPCB.csv`](hardware/BOM_JLCPCB.csv): Verified JLCPCB/LCSC bill of materials (`STM32G070CBT6` `C529338`, `MAX3485ESA+` `C5279039`, `SM712` `C84093` asymmetrical RS485 surge TVS, `MP1584EN` `C454188` 24V industrial buck, `AO3401A` `C15127` reverse-polarity P-MOSFET).
+- [`hardware/CPL_PickAndPlace.csv`](hardware/CPL_PickAndPlace.csv): SMT component centroid & rotation table for automated pick-and-place assembly.
+- [`hardware/HARDWARE_REFERENCE.md`](hardware/HARDWARE_REFERENCE.md): MCU DMA pin mapping (`USART2` auto-DE turnaround), fail-safe bias network, and 4-layer EMC stackup (`JLC04161H-7628`).
+
+---
+
 ## Quick Start & Verification
 
 ```bash
